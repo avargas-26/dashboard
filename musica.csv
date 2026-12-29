@@ -1,0 +1,185 @@
+﻿participante,fecha,tipo,minutos,origen_declarado,grupo
+P1,2026-11-25,Álbum,38,Biblioteca propia,Elección
+P1,2026-11-26,Álbum,58,Biblioteca propia,Elección
+P1,2026-11-28,Playlist,8,Biblioteca propia,Elección
+P1,2026-12-02,Álbum,43,Biblioteca propia,Elección
+P1,2026-12-03,Álbum,74,Biblioteca propia,Elección
+P1,2026-12-07,Álbum,32,Biblioteca propia,Elección
+P1,2026-12-10,Álbum,37,Biblioteca propia,Elección
+P1,2026-12-12,Álbum,155,Biblioteca propia,Elección
+P1,2026-12-14,Álbum,69,Biblioteca propia,Elección
+P2,2026-11-26,Playlist,210,propio,Mixto
+P2,2026-11-27,Playlist,120,propio,Mixto
+P2,2026-11-28,Playlist,75,propio,Elección
+P2,2026-11-29,Playlist,150,propio,Mixto
+P2,2026-11-30,Playlist,300,propio,Mixto
+P2,2026-12-01,Sin especificar,5,propio,Elección
+P2,2026-12-02,Playlist,20,propio,Elección
+P2,2026-12-03,Playlist,300,propio,Mixto
+P2,2026-12-04,Playlist,120,propio,Mixto
+P2,2026-12-05,Playlist,270,propio,Elección
+P2,2026-12-07,Playlist,285,propio,Mixto
+P2,2026-12-08,Playlist,140,propio,Elección
+P2,2026-12-09,Sin especificar,120,propio,Elección
+P2,2026-12-11,Sin especificar,540,propio,Elección
+P2,2026-12-13,Sin especificar,5,propio,Elección
+P2,2026-12-14,Sin especificar,120,propio,Elección
+P2,2026-12-15,Sin especificar,320,propio,Elección
+P2,2026-12-18,Sin especificar,280,propio,Elección
+P3,2026-11-25,Playlist,42,Anteriormente guardado,Elección
+P3,2026-11-26,Playlist,30,Recomendación en pantalla de inicio,Recomendación
+P3,2026-11-26,Playlist,30,Recomendación en pantalla de inicio,Recomendación
+P3,2026-11-27,Playlist,30,Recomendación en pantalla de inicio,Recomendación
+P3,2026-11-27,Playlist,30,Búsqueda propia,Elección
+P3,2026-11-28,Playlist,10,Anteriormente guardado,Elección
+P3,2026-11-28,Playlist,20,Recomendación,Recomendación
+P3,2026-11-28,Playlist,30,Recomendación,Recomendación
+P3,2026-11-29,Playlist,30,Recomendación,Recomendación
+P3,2026-11-29,Playlist,40,Anteriormente guardado,Elección
+P3,2026-11-29,Playlist,20,Anteriormente guardado,Elección
+P3,2026-11-29,Artista,20,Búsqueda y reproducción automática,Mixto
+P3,2026-11-29,Playlist,15,Recomendación en pantalla de inicio,Recomendación
+P3,2026-11-29,Playlist,15,Recomendación en pantalla de inicio,Recomendación
+P3,2026-12-02,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-02,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-03,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-03,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-04,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-04,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-05,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-05,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-06,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-06,Playlist,30,Creado por Spotify,Recomendación
+P3,2026-12-10,Playlist,30,Anteriormente guardado,Elección
+P3,2026-12-10,Playlist,30,Anteriormente guardado,Elección
+P3,2026-12-11,Playlist,30,Anteriormente guardado,Elección
+P3,2026-12-11,Playlist,30,Anteriormente guardado,Elección
+P3,2026-12-12,Playlist,30,Anteriormente guardado,Elección
+P3,2026-12-12,Playlist,30,Anteriormente guardado,Elección
+P3,2026-12-15,Playlist,20,Anteriormente guardado,Elección
+P3,2026-12-16,Playlist,20,Anteriormente guardado,Elección
+P4,2026-11-18,Artista,17,Búsqueda propia,Elección
+P4,2026-11-18,Artista,96,Creado por Spotify,Recomendación
+P4,2026-11-18,Artista,45,Búsqueda propia,Elección
+P4,2026-11-19,Artista,75,Búsqueda propia,Elección
+P4,2026-11-20,Artista,39,Búsqueda propia,Elección
+P4,2026-11-20,Artista,6,Creado por Spotify,Recomendación
+P4,2026-11-25,Artista,24,Reproducción automática,Recomendación
+P4,2026-11-25,Playlist,9,Creado por Spotify,Recomendación
+P4,2026-11-25,Artista,3,Búsqueda propia,Elección
+P4,2026-11-25,Artista,15,Búsqueda propia,Elección
+P4,2026-11-25,Artista,3,Búsqueda propia,Elección
+P4,2026-11-25,Artista,3,Búsqueda propia,Elección
+P4,2026-11-25,Artista,3,Búsqueda propia,Elección
+P4,2026-11-25,Artista,3,Búsqueda propia,Elección
+P4,2026-11-25,Playlist,6,Búsqueda propia,Elección
+P4,2026-11-25,Podcast,60,Búsqueda propia,Elección
+P4,2026-11-25,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-11-25,Artista,3,Búsqueda propia,Elección
+P4,2026-11-25,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-11-26,Artista,3,Búsqueda propia,Elección
+P4,2026-11-26,Playlist,66,Creado por Spotify,Recomendación
+P4,2026-11-26,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-11-26,Artista,21,Búsqueda propia,Elección
+P4,2026-11-26,Artista,69,Reproducción automática,Recomendación
+P4,2026-11-26,Artista,21,Búsqueda propia,Elección
+P4,2026-11-27,Playlist,36,Creado por Spotify,Recomendación
+P4,2026-11-27,Artista,33,Reproducción automática,Recomendación
+P4,2026-11-27,Artista,3,Búsqueda propia,Elección
+P4,2026-11-27,Playlist,15,Creado por Spotify,Recomendación
+P4,2026-11-27,Playlist,54,Creado por Spotify,Recomendación
+P4,2026-11-28,Artista,6,Búsqueda propia,Elección
+P4,2026-11-30,Playlist,33,Creado por Spotify,Recomendación
+P4,2026-11-30,Artista,12,Búsqueda propia,Elección
+P4,2026-12-01,Artista,9,Reproducción automática,Recomendación
+P4,2026-12-01,Artista,6,Búsqueda propia,Elección
+P4,2026-12-01,Artista,6,Búsqueda propia,Elección
+P4,2026-12-01,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-01,Artista,9,Búsqueda propia,Elección
+P4,2026-12-01,Artista,3,Búsqueda propia,Elección
+P4,2026-12-01,Artista,165,Reproducción automática,Recomendación
+P4,2026-12-01,Artista,6,Búsqueda propia,Elección
+P4,2026-12-01,Playlist,6,Creado por Spotify,Recomendación
+P4,2026-12-01,Artista,3,Búsqueda propia,Elección
+P4,2026-12-01,Artista,105,Reproducción automática,Recomendación
+P4,2026-12-01,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-01,Artista,9,Búsqueda propia,Elección
+P4,2026-12-02,Artista,135,Reproducción automática,Recomendación
+P4,2026-12-02,Artista,21,Búsqueda propia,Elección
+P4,2026-12-02,Artista,3,Búsqueda propia,Elección
+P4,2026-12-02,Playlist,24,Creado por Spotify,Recomendación
+P4,2026-12-02,Playlist,24,Creado por Spotify,Recomendación
+P4,2026-12-03,Playlist,48,Creado por Spotify,Recomendación
+P4,2026-12-03,Artista,30,Búsqueda propia,Elección
+P4,2026-12-03,Artista,12,Reproducción automática,Recomendación
+P4,2026-12-04,Artista,3,Búsqueda propia,Elección
+P4,2026-12-05,Artista,6,Reproducción automática,Recomendación
+P4,2026-12-07,Playlist,12,Búsqueda propia,Elección
+P4,2026-12-08,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-08,Artista,3,Búsqueda propia,Elección
+P4,2026-12-08,Playlist,9,Creado por Spotify,Recomendación
+P4,2026-12-08,Artista,3,Búsqueda propia,Elección
+P4,2026-12-08,Playlist,36,Creado por Spotify,Recomendación
+P4,2026-12-08,Artista,3,Búsqueda propia,Elección
+P4,2026-12-08,Artista,15,Búsqueda propia,Elección
+P4,2026-12-08,Artista,6,Búsqueda propia,Elección
+P4,2026-12-08,Artista,24,Reproducción automática,Recomendación
+P4,2026-12-08,Playlist,45,Creado por Spotify,Recomendación
+P4,2026-12-08,Artista,3,Búsqueda propia,Elección
+P4,2026-12-09,Artista,18,Reproducción automática,Recomendación
+P4,2026-12-09,Artista,9,Búsqueda propia,Elección
+P4,2026-12-09,Artista,168,Reproducción automática,Recomendación
+P4,2026-12-09,Playlist,36,Creado por Spotify,Recomendación
+P4,2026-12-09,Playlist,15,Creado por Spotify,Recomendación
+P4,2026-12-10,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-10,Artista,27,Reproducción automática,Recomendación
+P4,2026-12-10,Artista,3,Búsqueda propia,Elección
+P4,2026-12-10,Artista,21,Reproducción automática,Recomendación
+P4,2026-12-10,Artista,3,Búsqueda propia,Elección
+P4,2026-12-10,Artista,9,Reproducción automática,Recomendación
+P4,2026-12-10,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-10,Artista,3,Búsqueda propia,Elección
+P4,2026-12-10,Artista,87,Reproducción automática,Recomendación
+P4,2026-12-10,Artista,3,Búsqueda propia,Elección
+P4,2026-12-10,Artista,3,Búsqueda propia,Elección
+P4,2026-12-10,Artista,3,Búsqueda propia,Elección
+P4,2026-12-10,Artista,54,Reproducción automática,Recomendación
+P4,2026-12-11,Playlist,48,Creado por Spotify,Recomendación
+P4,2026-12-11,Artista,6,Reproducción automática,Recomendación
+P4,2026-12-11,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-11,Playlist,48,Creado por Spotify,Recomendación
+P4,2026-12-11,Artista,18,Reproducción automática,Recomendación
+P4,2026-12-11,Artista,6,Búsqueda propia,Elección
+P4,2026-12-14,Artista,12,Búsqueda propia,Elección
+P4,2026-12-14,Artista,9,Reproducción automática,Recomendación
+P4,2026-12-14,Podcast,30,Búsqueda propia,Elección
+P4,2026-12-14,Artista,6,Reproducción automática,Recomendación
+P4,2026-12-14,Artista,18,Búsqueda propia,Elección
+P4,2026-12-14,Artista,3,Búsqueda propia,Elección
+P4,2026-12-14,Artista,15,Búsqueda propia,Elección
+P4,2026-12-14,Playlist,81,Creado por Spotify,Recomendación
+P4,2026-12-14,Playlist,6,Creado por Spotify,Recomendación
+P4,2026-12-15,Playlist,75,Creado por Spotify,Recomendación
+P4,2026-12-15,Playlist,27,Creado por Spotify,Recomendación
+P4,2026-12-15,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-15,Artista,3,Búsqueda propia,Elección
+P4,2026-12-15,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-15,Artista,3,Búsqueda propia,Elección
+P4,2026-12-15,Artista,3,Búsqueda propia,Elección
+P4,2026-12-15,Artista,6,Reproducción automática,Recomendación
+P4,2026-12-16,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-16,Artista,9,Reproducción,Recomendación
+P4,2026-12-16,Artista,15,Búsqueda propia,Elección
+P4,2026-12-16,Artista,9,Reproducción automática,Recomendación
+P4,2026-12-16,Playlist,6,Creado por Spotify,Recomendación
+P4,2026-12-16,Playlist,3,Creado por Spotify,Recomendación
+P4,2026-12-16,Artista,6,Reproducción automática,Recomendación
+P4,2026-12-16,Artista,12,Búsqueda propia,Elección
+P4,2026-12-17,Artista,3,Búsqueda propia,Elección
+P4,2026-12-17,Artista,48,Búsqueda propia,Elección
+P4,2026-12-17,Artista,3,Búsqueda propia,Elección
+P4,2026-12-18,Artista,3,Búsqueda propia,Elección
+P4,2026-12-18,Playlist,33,Creado por Spotify,Recomendación
+P4,2026-12-18,Artista,15,Búsqueda propia,Elección
+P4,2026-12-18,Artista,3,Búsqueda propia,Elección
+P4,2026-12-18,Artista,9,Búsqueda propia,Elección

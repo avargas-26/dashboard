@@ -1,0 +1,321 @@
+﻿participante,fecha,categoria,minutos
+P1,2026-11-25,Lectura,12.0
+P1,2026-11-25,Redes sociales,7.0
+P1,2026-11-25,Plataformas de audio,5.0
+P1,2026-11-26,Lectura,386.0
+P1,2026-11-26,Redes sociales,6.0
+P1,2026-11-27,Lectura,91.0
+P1,2026-11-27,Redes sociales,5.0
+P1,2026-11-27,Plataformas de audio,4.0
+P1,2026-11-28,Lectura,48.0
+P1,2026-11-28,Redes sociales,7.0
+P1,2026-11-28,Plataformas de audio,1.0
+P1,2026-11-29,Lectura,96.0
+P1,2026-11-29,Redes sociales,7.0
+P1,2026-11-29,Plataformas de audio,7.0
+P1,2026-11-30,Redes sociales,22.0
+P1,2026-11-30,Plataformas de audio,2.0
+P1,2026-12-01,Lectura,63.0
+P1,2026-12-01,Redes sociales,2.0
+P1,2026-12-01,Plataformas de audio,0.5
+P1,2026-12-03,Lectura,12.0
+P1,2026-12-04,Plataformas de vídeo,22.0
+P1,2026-12-04,Lectura,100.0
+P1,2026-12-04,Redes sociales,8.0
+P1,2026-12-04,Plataformas de audio,1.0
+P1,2026-12-05,Lectura,16.0
+P1,2026-12-05,Redes sociales,11.0
+P1,2026-12-05,Plataformas de audio,1.0
+P1,2026-12-06,Lectura,29.0
+P1,2026-12-06,Redes sociales,10.0
+P1,2026-12-07,Redes sociales,9.0
+P1,2026-12-08,Lectura,40.0
+P1,2026-12-08,Redes sociales,2.0
+P1,2026-12-09,Lectura,86.0
+P1,2026-12-09,Redes sociales,13.0
+P1,2026-12-10,Lectura,81.0
+P1,2026-12-10,Redes sociales,13.0
+P1,2026-12-11,Lectura,42.0
+P1,2026-12-11,Plataformas de audio,1.0
+P1,2026-12-12,Lectura,25.0
+P1,2026-12-13,Lectura,9.0
+P1,2026-12-13,Redes sociales,8.0
+P1,2026-12-13,Plataformas de audio,2.0
+P1,2026-12-14,Lectura,62.0
+P1,2026-12-14,Redes sociales,29.0
+P1,2026-12-15,Redes sociales,37.0
+P1,2026-12-15,Lectura,24.0
+P2,2026-11-25,Mensajería,120.0
+P2,2026-11-25,Redes sociales,103.0
+P2,2026-11-25,Otras apps,83.0
+P2,2026-11-26,Mensajería,105.0
+P2,2026-11-26,Otras apps,80.0
+P2,2026-11-26,Redes sociales,38.0
+P2,2026-11-27,Redes sociales,191.0
+P2,2026-11-27,Plataformas de vídeo,104.0
+P2,2026-11-27,Otras apps,39.0
+P2,2026-11-28,Redes sociales,128.0
+P2,2026-11-28,Otras apps,22.0
+P2,2026-11-29,Redes sociales,90.0
+P2,2026-11-29,Otras apps,73.0
+P2,2026-11-29,Plataformas de vídeo,10.0
+P2,2026-11-30,Mensajería,195.0
+P2,2026-11-30,Redes sociales,111.0
+P2,2026-11-30,Otras apps,43.0
+P2,2026-12-02,Redes sociales,158.0
+P2,2026-12-02,Mensajería,114.0
+P2,2026-12-02,Otras apps,24.0
+P2,2026-12-02,Plataformas de vídeo,18.0
+P2,2026-12-03,Redes sociales,74.0
+P2,2026-12-03,Mensajería,85.0
+P2,2026-12-03,Otras apps,28.0
+P2,2026-12-04,Redes sociales,78.0
+P2,2026-12-04,Mensajería,86.0
+P2,2026-12-04,Otras apps,67.0
+P2,2026-12-05,Mensajería,187.0
+P2,2026-12-05,Redes sociales,221.0
+P2,2026-12-05,Otras apps,58.0
+P2,2026-12-05,Plataformas de vídeo,19.0
+P2,2026-12-06,Redes sociales,138.0
+P2,2026-12-06,Mensajería,39.0
+P2,2026-12-06,Otras apps,1.0
+P2,2026-12-07,Mensajería,66.0
+P2,2026-12-07,Redes sociales,24.0
+P2,2026-12-07,Otras apps,18.0
+P2,2026-12-08,Mensajería,102.0
+P2,2026-12-08,Otras apps,79.0
+P2,2026-12-08,Redes sociales,45.0
+P2,2026-12-09,Redes sociales,84.0
+P2,2026-12-09,Mensajería,45.0
+P2,2026-12-09,Otras apps,21.0
+P2,2026-12-10,Redes sociales,46.0
+P2,2026-12-10,Mensajería,27.0
+P2,2026-12-10,Otras apps,12.0
+P2,2026-12-11,Mensajería,91.0
+P2,2026-12-11,Redes sociales,68.0
+P2,2026-12-11,Otras apps,66.0
+P2,2026-12-14,Otras apps,118.0
+P2,2026-12-14,Redes sociales,112.0
+P2,2026-12-15,Mensajería,78.0
+P2,2026-12-15,Otras apps,78.0
+P2,2026-12-15,Redes sociales,30.0
+P2,2026-12-16,Mensajería,81.0
+P2,2026-12-16,Otras apps,60.0
+P2,2026-12-16,Redes sociales,51.0
+P2,2026-12-17,Mensajería,152.0
+P2,2026-12-17,Otras apps,20.0
+P3,2026-11-25,Plataformas de vídeo,77.0
+P3,2026-11-25,Redes sociales,38.0
+P3,2026-11-25,Redes sociales,36.0
+P3,2026-11-25,Juegos,19.0
+P3,2026-11-25,Otras apps,16.0
+P3,2026-11-25,Mensajería,16.0
+P3,2026-11-25,Otras apps,15.0
+P3,2026-11-26,Plataformas de vídeo,75.0
+P3,2026-11-26,Juegos,43.0
+P3,2026-11-26,Plataformas de vídeo,37.0
+P3,2026-11-26,Mensajería,34.0
+P3,2026-11-26,Otras apps,29.0
+P3,2026-11-26,Otras apps,21.0
+P3,2026-11-26,Otras apps,9.0
+P3,2026-11-27,Plataformas de vídeo,67.0
+P3,2026-11-27,Mensajería,30.0
+P3,2026-11-27,Redes sociales,20.0
+P3,2026-11-27,Otras apps,10.0
+P3,2026-11-27,Juegos,8.0
+P3,2026-11-27,Redes sociales,7.0
+P3,2026-11-28,Plataformas de vídeo,220.0
+P3,2026-11-28,Juegos,27.0
+P3,2026-11-28,Mensajería,22.0
+P3,2026-11-28,Otras apps,21.0
+P3,2026-11-28,Otras apps,20.0
+P3,2026-11-28,Redes sociales,12.0
+P3,2026-11-29,Plataformas de vídeo,53.0
+P3,2026-11-29,Otras apps,45.0
+P3,2026-11-29,Mensajería,34.0
+P3,2026-11-29,Redes sociales,26.0
+P3,2026-11-29,Redes sociales,19.0
+P3,2026-11-29,Otras apps,18.0
+P3,2026-11-30,Redes sociales,77.0
+P3,2026-11-30,Redes sociales,54.0
+P3,2026-11-30,Plataformas de vídeo,51.0
+P3,2026-11-30,Juegos,45.0
+P3,2026-11-30,Otras apps,38.0
+P3,2026-11-30,Mensajería,22.0
+P3,2026-12-01,Plataformas de vídeo,115.0
+P3,2026-12-01,Redes sociales,42.0
+P3,2026-12-01,Juegos,40.0
+P3,2026-12-01,Mensajería,35.0
+P3,2026-12-01,Redes sociales,19.0
+P3,2026-12-01,Otras apps,5.0
+P3,2026-12-02,Plataformas de vídeo,197.0
+P3,2026-12-02,Mensajería,67.0
+P3,2026-12-02,Plataformas de vídeo,43.0
+P3,2026-12-02,Redes sociales,23.0
+P3,2026-12-02,Otras apps,22.0
+P3,2026-12-02,Otras apps,10.0
+P3,2026-12-03,Plataformas de vídeo,158.0
+P3,2026-12-03,Mensajería,34.0
+P3,2026-12-03,Juegos,32.0
+P3,2026-12-03,Redes sociales,23.0
+P3,2026-12-03,Otras apps,13.0
+P3,2026-12-04,Plataformas de vídeo,144.0
+P3,2026-12-04,Juegos,65.0
+P3,2026-12-04,Redes sociales,55.0
+P3,2026-12-04,Mensajería,47.0
+P3,2026-12-04,Redes sociales,26.0
+P3,2026-12-04,Otras apps,7.0
+P3,2026-12-05,Plataformas de vídeo,65.0
+P3,2026-12-05,Redes sociales,50.0
+P3,2026-12-05,Redes sociales,33.0
+P3,2026-12-05,Mensajería,26.0
+P3,2026-12-05,Otras apps,24.0
+P3,2026-12-05,Juegos,18.0
+P3,2026-12-06,Juegos,80.0
+P3,2026-12-06,Plataformas de vídeo,51.0
+P3,2026-12-06,Redes sociales,47.0
+P3,2026-12-06,Mensajería,45.0
+P3,2026-12-06,Redes sociales,18.0
+P3,2026-12-06,Plataformas de vídeo,16.0
+P3,2026-12-07,Redes sociales,41.0
+P3,2026-12-07,Plataformas de vídeo,40.0
+P3,2026-12-07,Juegos,35.0
+P3,2026-12-07,Otras apps,25.0
+P3,2026-12-07,Plataformas de vídeo,23.0
+P3,2026-12-07,Mensajería,11.0
+P3,2026-12-08,Juegos,59.0
+P3,2026-12-08,Redes sociales,39.0
+P3,2026-12-08,Otras apps,9.0
+P3,2026-12-08,Otras apps,9.0
+P3,2026-12-08,Redes sociales,7.0
+P3,2026-12-08,Mensajería,6.0
+P3,2026-12-08,Otras apps,3.0
+P3,2026-12-09,Plataformas de vídeo,128.0
+P3,2026-12-09,Redes sociales,48.0
+P3,2026-12-09,Redes sociales,26.0
+P3,2026-12-09,Mensajería,24.0
+P3,2026-12-09,Juegos,22.0
+P3,2026-12-09,Otras apps,14.0
+P3,2026-12-10,Plataformas de vídeo,139.0
+P3,2026-12-10,Plataformas de vídeo,67.0
+P3,2026-12-10,Mensajería,42.0
+P3,2026-12-10,Juegos,38.0
+P3,2026-12-10,Redes sociales,28.0
+P3,2026-12-10,Plataformas de vídeo,17.0
+P3,2026-12-11,Plataformas de vídeo,64.0
+P3,2026-12-11,Mensajería,37.0
+P3,2026-12-11,Redes sociales,18.0
+P3,2026-12-11,Redes sociales,17.0
+P3,2026-12-11,Otras apps,16.0
+P3,2026-12-11,Juegos,12.0
+P3,2026-12-12,Redes sociales,32.0
+P3,2026-12-12,Mensajería,28.0
+P3,2026-12-12,Redes sociales,18.0
+P3,2026-12-12,Plataformas de vídeo,17.0
+P3,2026-12-12,Otras apps,13.0
+P3,2026-12-12,Juegos,11.0
+P3,2026-12-13,Plataformas de vídeo,141.0
+P3,2026-12-13,Redes sociales,56.0
+P3,2026-12-13,Juegos,46.0
+P3,2026-12-13,Plataformas de vídeo,41.0
+P3,2026-12-13,Mensajería,22.0
+P3,2026-12-13,Otras apps,21.0
+P3,2026-12-14,Juegos,94.0
+P3,2026-12-14,Plataformas de vídeo,49.0
+P3,2026-12-14,Plataformas de vídeo,45.0
+P3,2026-12-14,Mensajería,27.0
+P3,2026-12-14,Redes sociales,21.0
+P3,2026-12-14,Redes sociales,11.0
+P3,2026-12-15,Plataformas de vídeo,255.0
+P3,2026-12-15,Mensajería,55.0
+P3,2026-12-15,Juegos,51.0
+P3,2026-12-15,Redes sociales,33.0
+P3,2026-12-15,Redes sociales,29.0
+P3,2026-12-15,Otras apps,25.0
+P3,2026-12-16,Plataformas de vídeo,77.0
+P3,2026-12-16,Juegos,76.0
+P3,2026-12-16,Mensajería,52.0
+P3,2026-12-16,Redes sociales,39.0
+P3,2026-12-16,Redes sociales,19.0
+P3,2026-12-16,Otras apps,15.0
+P4,2026-11-25,Mensajería,57.0
+P4,2026-11-25,Redes sociales,66.0
+P4,2026-11-25,Plataformas de audio,15.0
+P4,2026-11-25,Otras apps,115.0
+P4,2026-11-26,Mensajería,39.0
+P4,2026-11-26,Redes sociales,74.0
+P4,2026-11-26,Plataformas de audio,4.0
+P4,2026-11-26,Otras apps,92.0
+P4,2026-11-27,Mensajería,36.0
+P4,2026-11-27,Redes sociales,93.0
+P4,2026-11-27,Plataformas de audio,4.0
+P4,2026-11-27,Otras apps,55.0
+P4,2026-11-28,Mensajería,82.0
+P4,2026-11-28,Redes sociales,191.0
+P4,2026-11-28,Plataformas de audio,0.5
+P4,2026-11-29,Mensajería,52.0
+P4,2026-11-29,Redes sociales,101.0
+P4,2026-11-29,Otras apps,30.0
+P4,2026-11-30,Mensajería,38.0
+P4,2026-11-30,Redes sociales,82.0
+P4,2026-11-30,Plataformas de audio,1.0
+P4,2026-11-30,Otras apps,25.0
+P4,2026-12-01,Mensajería,33.0
+P4,2026-12-01,Redes sociales,105.0
+P4,2026-12-01,Plataformas de audio,22.0
+P4,2026-12-01,Otras apps,130.0
+P4,2026-12-02,Mensajería,82.0
+P4,2026-12-02,Redes sociales,150.0
+P4,2026-12-02,Plataformas de audio,23.0
+P4,2026-12-02,Otras apps,146.0
+P4,2026-12-03,Mensajería,51.0
+P4,2026-12-04,Mensajería,51.0
+P4,2026-12-04,Redes sociales,134.0
+P4,2026-12-04,Plataformas de vídeo,1.0
+P4,2026-12-04,Plataformas de audio,1.0
+P4,2026-12-04,Otras apps,22.0
+P4,2026-12-06,Mensajería,32.0
+P4,2026-12-06,Redes sociales,146.0
+P4,2026-12-06,Otras apps,119.0
+P4,2026-12-07,Mensajería,32.0
+P4,2026-12-07,Redes sociales,139.0
+P4,2026-12-07,Plataformas de audio,4.0
+P4,2026-12-07,Otras apps,94.0
+P4,2026-12-08,Mensajería,38.0
+P4,2026-12-08,Redes sociales,96.0
+P4,2026-12-08,Plataformas de audio,19.0
+P4,2026-12-09,Mensajería,45.0
+P4,2026-12-09,Redes sociales,104.0
+P4,2026-12-09,Plataformas de audio,3.0
+P4,2026-12-09,Otras apps,129.0
+P4,2026-12-10,Mensajería,44.0
+P4,2026-12-10,Redes sociales,102.0
+P4,2026-12-10,Plataformas de audio,5.0
+P4,2026-12-10,Otras apps,49.0
+P4,2026-12-11,Mensajería,68.0
+P4,2026-12-11,Redes sociales,133.0
+P4,2026-12-11,Plataformas de vídeo,1.0
+P4,2026-12-11,Plataformas de audio,3.0
+P4,2026-12-11,Otras apps,63.0
+P4,2026-12-12,Mensajería,4.0
+P4,2026-12-12,Redes sociales,13.0
+P4,2026-12-12,Otras apps,13.0
+P4,2026-12-13,Mensajería,10.0
+P4,2026-12-13,Redes sociales,6.0
+P4,2026-12-14,Mensajería,38.0
+P4,2026-12-14,Redes sociales,109.0
+P4,2026-12-14,Plataformas de audio,10.0
+P4,2026-12-14,Otras apps,66.0
+P4,2026-12-15,Mensajería,32.0
+P4,2026-12-15,Redes sociales,77.0
+P4,2026-12-15,Plataformas de audio,8.0
+P4,2026-12-15,Otras apps,53.0
+P4,2026-12-16,Mensajería,37.0
+P4,2026-12-16,Redes sociales,144.0
+P4,2026-12-16,Plataformas de audio,10.0
+P4,2026-12-16,Otras apps,80.0
+P4,2026-12-17,Mensajería,27.0
+P4,2026-12-17,Redes sociales,61.0
+P4,2026-12-17,Plataformas de audio,4.0
+P4,2026-12-17,Otras apps,28.0
+P4,2026-12-18,Mensajería,31.0
